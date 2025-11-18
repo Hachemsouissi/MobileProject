@@ -1,0 +1,9 @@
+<resources>
+        <string name="app_name">MyProjectXo</string>
+    <string-array name="nombre_parties_array">
+        <item>1 partie</item>
+        <item>2 parties</item>
+        <item>5 parties</item>
+        <item>10 parties</item>
+    </string-array>
+</resources>
