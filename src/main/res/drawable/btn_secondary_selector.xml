@@ -1,20 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
 <selector xmlns:android="http://schemas.android.com/apk/res/android">
-    <item android:state_pressed="true">
-        <shape android:shape="rectangle">
-            <gradient
-                android:startColor="#412A6D"
-                android:endColor="#352159"
-                android:angle="45"/>
-            <corners android:radius="20dp"/>
-        </shape>
-    </item>
-    <item>
-        <shape android:shape="rectangle">
-            <gradient
-                android:startColor="#533483"
-                android:endColor="#46297A"
-                android:angle="45"/>
-            <corners android:radius="20dp"/>
-        </shape>
-    </item>
+
 </selector>

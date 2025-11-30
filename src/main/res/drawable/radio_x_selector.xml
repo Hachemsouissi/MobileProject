@@ -1,19 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
 <selector xmlns:android="http://schemas.android.com/apk/res/android">
     <item android:state_checked="true">
         <shape android:shape="rectangle">
             <gradient
-                android:startColor="#E94560"
-                android:endColor="#C13550"
-                android:angle="45"/>
-            <corners android:radius="18dp"/>
-            <stroke android:width="3dp" android:color="#FFFFFF"/>
+                android:angle="0"
+                android:startColor="#BA68C8"
+                android:endColor="#AB47BC"
+                android:type="linear" />
+            <corners android:radius="12dp" />
+            <stroke android:width="2dp" android:color="#FFFFFF" />
         </shape>
     </item>
     <item>
         <shape android:shape="rectangle">
-            <solid android:color="#1F4068"/>
-            <corners android:radius="18dp"/>
-            <stroke android:width="2dp" android:color="#E94560"/>
+            <solid android:color="#3C2A54" />
+            <corners android:radius="12dp" />
+            <stroke android:width="1dp" android:color="#7E57C2" />
         </shape>
     </item>
 </selector>

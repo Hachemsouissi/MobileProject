@@ -16,7 +16,6 @@ public class TournoiResultat implements Serializable {
         this.totalParties = totalParties;
         this.vainqueur = vainqueur;
     }
-    // Getters
     public int getScoreX() { return scoreX; }
     public int getScoreO() { return scoreO; }
     public int getPartiesNulles() { return partiesNulles; }
