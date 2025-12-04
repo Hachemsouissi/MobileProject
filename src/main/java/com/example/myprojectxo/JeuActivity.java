@@ -182,7 +182,7 @@ public class JeuActivity extends AppCompatActivity {
             @Override
             public void run() {
                 Toast.makeText(JeuActivity.this,
-                        "🎉 Le joueur " + gagnant + " a gagné !",
+                        " Le joueur " + gagnant + " a gagné !",
                         Toast.LENGTH_LONG).show();
 
                 passerPartieSuivante();
@@ -198,7 +198,7 @@ public class JeuActivity extends AppCompatActivity {
             @Override
             public void run() {
                 Toast.makeText(JeuActivity.this,
-                        "🤝 Match nul !",
+                        " Match nul !",
                         Toast.LENGTH_LONG).show();
 
                 passerPartieSuivante();
@@ -241,7 +241,7 @@ public class JeuActivity extends AppCompatActivity {
 
     private void updateGameNumber() {
         if (gameNumberText != null) {
-            gameNumberText.setText("🎯 Partie " + partieActuelle + " / " + partiesTotales);
+            gameNumberText.setText(" Partie " + partieActuelle + " / " + partiesTotales);
         }
     }
 
@@ -298,18 +298,18 @@ public class JeuActivity extends AppCompatActivity {
         String message = "Résultat final du tournoi :\n\n" +
                 "Joueur ❌ : " + scoreX + " victoires\n" +
                 "Joueur ⭕ : " + scoreO + " victoires\n" +
-                "⚖️ Matchs nuls : " + nuls + "\n" +
-                "📊 Total parties : " + partiesTotales + "\n\n";
+                " Matchs nuls : " + nuls + "\n" +
+                " Total parties : " + partiesTotales + "\n\n";
 
         if (resultat.getVainqueur().equals("Égalité")) {
-            message += "🎊 Résultat : " + resultat.getVainqueur() + " !";
+            message += " Résultat : " + resultat.getVainqueur() + " !";
         } else {
-            message += "🏅 Vainqueur : Joueur " + resultat.getVainqueur() + " !";
+            message += " Vainqueur : Joueur " + resultat.getVainqueur() + " !";
         }
 
         builder.setMessage(message);
 
-        builder.setPositiveButton("💾 Sauvegarder", new DialogInterface.OnClickListener() {
+        builder.setPositiveButton(" Sauvegarder", new DialogInterface.OnClickListener() {
             @Override
             public void onClick(DialogInterface dialog, int which) {
                 sauvegarderResultat(resultat);
@@ -317,7 +317,7 @@ public class JeuActivity extends AppCompatActivity {
             }
         });
 
-        builder.setNegativeButton("🏠 Accueil", new DialogInterface.OnClickListener() {
+        builder.setNegativeButton(" Accueil", new DialogInterface.OnClickListener() {
             @Override
             public void onClick(DialogInterface dialog, int which) {
                 retourAccueil();
